@@ -5,12 +5,23 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.item').forEach(item => {
         const price = Number(item.querySelector('.price').textContent.replace(/[^0-9.-]/g, ''));
         const buy = item.querySelector('.buy');
+        const sell = item.querySelector('.sell');
+        let count = 0;
         const quantity = item.querySelector('.quantity');
 
         buy.addEventListener('click', () => {
             if (balance < price) return;
             balance -= price;
-            quantity.value = Number(quantity.value) + 1;
+            count += 1;
+            quantity.value = count;
+            balanceEl.textContent = '$' + balance.toLocaleString('en-US');
+        });
+
+        sell.addEventListener('click', () => {
+            if (count < 1) return;
+            count -= 1;
+            balance += price;
+            quantity.value = count;
             balanceEl.textContent = '$' + balance.toLocaleString('en-US');
         });
     });
