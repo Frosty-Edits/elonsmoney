@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
         buy.addEventListener('click', () => {
             if (balance < price) return;
             balance -= price;
+            quantity.value = Number(quantity.value) + 1;
             balanceEl.textContent = '$' + balance.toLocaleString('en-US');
         });
     });
