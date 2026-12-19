@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spend Elon's Money</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+    <img src="img/elon.jpg" alt="Elon Musk" width="200">
+    <h1>💸 Spend Elon's Money 💸</h1>
+    </center>
+    
+    <div id="balance">
+        <h2>Balance: <span id="balance-amount">$830,000,000,000</span></h2>
+    </div>
+
+    <div id="items">
+        <div class="item">
+            <img class="item-image" src="img/candy.jpg" alt="Candy">
+            <h3>Candy</h3>
+            <p class="price">$1</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/coca-cola.jpg" alt="Coca Cola">
+            <h3>Coca Cola</h3>
+            <p class="price">$2</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/burger.jpg" alt="Burger">
+            <h3>Burger</h3>
+            <p class="price">$6</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/pizza.jpg" alt="Pizza">
+            <h3>Pizza</h3>
+            <p class="price">$10</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/slipper.jpg" alt="Slipper">
+            <h3>Slipper</h3>
+            <p class="price">$24</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/skateboard.jpg" alt="Skateboard">
+            <h3>Skateboard</h3>
+            <p class="price">$50</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/airpods.jpg" alt="AirPods">
+            <h3>AirPods</h3>
+            <p class="price">$200</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/year-of-netflix.jpg" alt="1 Year of Netflix">
+            <h3>1 Year of Netflix</h3>
+            <p class="price">$350</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/gaming-console.jpg" alt="Gaming Console">
+            <h3>Gaming Console</h3>
+            <p class="price">$400</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/drone.jpg" alt="Drone">
+            <h3>Drone</h3>
+            <p class="price">$400</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/bike.jpg" alt="Bike">
+            <h3>Bike</h3>
+            <p class="price">$800</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/iphone.jpg" alt="iPhone 17 Pro Max">
+            <h3>iPhone 17 Pro Max</h3>
+            <p class="price">$1,200</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/kitten.jpg" alt="Kitten">
+            <h3>Kitten</h3>
+            <p class="price">$1,500</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/puppy.jpg" alt="Puppy">
+            <h3>Puppy</h3>
+            <p class="price">$1,500</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/macbookpro.jpg" alt="Macbook Pro">
+            <h3>Macbook Pro</h3>
+            <p class="price">$1,500</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/nikon-d850.jpg" alt="Nikon D850">
+            <h3>Nikon D850</h3>
+            <p class="price">$2,200</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/horse.jpg" alt="Horse">
+            <h3>Horse</h3>
+            <p class="price">$2,500</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/gaming-pc.jpg" alt="Gaming PC">
+            <h3>Gaming PC</h3>
+            <p class="price">$3,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/hot-tub.jpg" alt="Hot Tub">
+            <h3>Hot Tub</h3>
+            <p class="price">$6,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/luxury-wine.jpg" alt="Luxury Wine">
+            <h3>Luxury Wine</h3>
+            <p class="price">$7,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/diamond-ring.jpg" alt="Diamond Ring">
+            <h3>Diamond Ring</h3>
+            <p class="price">$10,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/neuralink.jpg" alt="Neuralink Implant">
+            <h3>Neuralink Implant</h3>
+            <p class="price">$10,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/jet-ski.jpg" alt="Jet Ski">
+            <h3>Jet Ski</h3>
+            <p class="price">$12,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/rolex.jpg" alt="Rolex">
+            <h3>Rolex</h3>
+            <p class="price">$15,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/vr-racing-simulator.jpg" alt="VR Racing Simulator">
+            <h3>VR Racing Simulator</h3>
+            <p class="price">$20,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/cybertruck.jpg" alt="Tesla Cybertruck">
+            <h3>Tesla Cybertruck</h3>
+            <p class="price">$80,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/model-s.jpg" alt="Tesla Model S">
+            <h3>Tesla Model S</h3>
+            <p class="price">$85,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/streaming-platform.jpg" alt="Subscription to Every Streaming Platform for 80 Years">
+            <h3>Subscription to Every Streaming Platform for 80 Years</h3>
+            <p class="price">$120,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/monster-truck.jpg" alt="Monster Truck">
+            <h3>Monster Truck</h3>
+            <p class="price">$150,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/7-wonders.jpg" alt="Tour all 7 Wonders of the World">
+            <h3>Tour all 7 Wonders of the World</h3>
+            <p class="price">$150,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/ferrari.jpg" alt="Ferrari">
+            <h3>Ferrari</h3>
+            <p class="price">$250,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/single-family-home.jpg" alt="Single Family Home">
+            <h3>Single Family Home</h3>
+            <p class="price">$300,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/rolls-royce.jpg" alt="Rolls-Royce">
+            <h3>Rolls-Royce</h3>
+            <p class="price">$700,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/gold-bar.jpg" alt="Gold Bar">
+            <h3>Gold Bar</h3>
+            <p class="price">$700,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/burj-al-arab.jpg" alt="Stay 1 Month in Royal Suite of Burj Al Arab">
+            <h3>Stay 1 Month in Royal Suite of Burj Al Arab</h3>
+            <p class="price">$720,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/superbowl-ad.jpg" alt="Superbowl Ad">
+            <h3>Superbowl Ad</h3>
+            <p class="price">$5,250,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/yacht.jpg" alt="Yacht">
+            <h3>Yacht</h3>
+            <p class="price">$7,500,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/m1-abrams.jpg" alt="M1 Abrams">
+            <h3>M1 Abrams</h3>
+            <p class="price">$8,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/formula-1-car.jpg" alt="Formula 1 Car">
+            <h3>Formula 1 Car</h3>
+            <p class="price">$15,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/apache-helicopter.jpg" alt="Apache Helicopter">
+            <h3>Apache Helicopter</h3>
+            <p class="price">$31,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/mansion.jpg" alt="Mansion">
+            <h3>Mansion</h3>
+            <p class="price">$45,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/private-jet.jpg" alt="Private Jet">
+            <h3>Private Jet</h3>
+            <p class="price">$75,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/plant-trees.jpg" alt="Plant 100 Million Trees">
+            <h3>Plant 100 Million Trees</h3>
+            <p class="price">$50,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/rocket.jpg" alt="SpaceX Rocket Launch">
+            <h3>SpaceX Rocket Launch</h3>
+            <p class="price">$67,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/make-a-movie.jpg" alt="Make a Movie">
+            <h3>Make a Movie</h3>
+            <p class="price">$100,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/boeing-747.jpg" alt="Boeing 747">
+            <h3>Boeing 747</h3>
+            <p class="price">$148,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item" data-once="true">
+            <img class="item-image" src="img/mona-lisa.jpg" alt="Mona Lisa">
+            <h3>Mona Lisa</h3>
+            <p class="price">$780,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/skyscraper.jpg" alt="Skyscraper">
+            <h3>Skyscraper</h3>
+            <p class="price">$850,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/cruise-ship.jpg" alt="Cruise Ship">
+            <h3>Cruise Ship</h3>
+            <p class="price">$930,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item">
+            <img class="item-image" src="img/nba-team.jpg" alt="NBA Team">
+            <h3>NBA Team</h3>
+            <p class="price">$2,120,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+        <div class="item" data-once="true">
+            <img class="item-image logo-image" src="img/x.jpg" alt="Twitter X">
+            <h3>Twitter (X)</h3>
+            <p class="price">$44,000,000,000</p>
+            <div class="controls">
+                <button class="sell">Sell</button>
+                <input class="quantity" type="number" min="0" step="1" value="0">
+                <button class="buy">Buy</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="receipt">
+        <h2>Receipt</h2>
+        <p id="receipt-date">Date</p>
+        <hr>
+        <div id="receipt-items">
+            
+        </div>
+        <hr>
+        <p id="receipt-total">Total: $0</p>
+        <p id="receipt-billion">(0 billion USD)</p>
+        <p id="receipt-percent">You only spent 0% of the total</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
