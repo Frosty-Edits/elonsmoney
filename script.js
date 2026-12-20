@@ -34,6 +34,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const buy = item.querySelector('.buy');
         const sell = item.querySelector('.sell');
         let count = 0;
+        const setCount = value => {
+            count = value;
+            quantity.value = value;
+        };
         const quantity = item.querySelector('.quantity');
 
         buy.addEventListener('click', () => {
@@ -42,8 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
             balance -= price;
-            count += 1;
-            quantity.value = count;
+            setCount(count + 1);
             refreshBalance();
             buy.disabled = balance < price;
             sell.disabled = count < 1;
@@ -56,13 +59,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (difference > 0) {
                 const affordable = Math.floor(balance / price);
                 const added = Math.min(difference, affordable, isOnce ? 1 : difference);
-                count += added;
+                setCount(count + added);
                 balance -= added * price;
             } else if (difference < 0) {
-                count = requested;
+                setCount(requested);
                 balance += Math.abs(difference) * price;
             }
-            quantity.value = count;
+            setCount(count);
             refreshBalance();
             buy.disabled = balance < price || (isOnce && count > 0);
             sell.disabled = count < 1;
@@ -71,9 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         sell.addEventListener('click', () => {
             if (count < 1) return;
-            count -= 1;
+            setCount(count - 1);
             balance += price;
-            quantity.value = count;
             refreshBalance();
             buy.disabled = balance < price;
             sell.disabled = count < 1;
