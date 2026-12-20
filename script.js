@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const balanceEl = document.getElementById('balance-amount');
     let balance = 830000000000;
     const formatMoney = value => '$' + value.toLocaleString('en-US');
+    const refreshBalance = () => { balanceEl.textContent = formatMoney(balance); };
 
     document.querySelectorAll('.item').forEach(item => {
         const price = Number(item.querySelector('.price').textContent.replace(/[^0-9.-]/g, ''));
@@ -16,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
             balance -= price;
             count += 1;
             quantity.value = count;
-            balanceEl.textContent = formatMoney(balance);
+            refreshBalance();
             buy.disabled = balance < price;
             sell.disabled = count < 1;
         });
@@ -34,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 balance += Math.abs(difference) * price;
             }
             quantity.value = count;
-            balanceEl.textContent = formatMoney(balance);
+            refreshBalance();
             buy.disabled = balance < price || (isOnce && count > 0);
             sell.disabled = count < 1;
         });
@@ -44,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
             count -= 1;
             balance += price;
             quantity.value = count;
-            balanceEl.textContent = formatMoney(balance);
+            refreshBalance();
             buy.disabled = balance < price;
             sell.disabled = count < 1;
         });
