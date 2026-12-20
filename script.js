@@ -5,13 +5,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.querySelectorAll('.item').forEach(item => {
         const price = Number(item.querySelector('.price').textContent.replace(/[^0-9.-]/g, ''));
+        const isOnce = item.hasAttribute('data-once');
         const buy = item.querySelector('.buy');
         const sell = item.querySelector('.sell');
         let count = 0;
         const quantity = item.querySelector('.quantity');
 
         buy.addEventListener('click', () => {
-            if (balance < price) return;
+            if (balance < price || (isOnce && count > 0)) return;
             balance -= price;
             count += 1;
             quantity.value = count;
