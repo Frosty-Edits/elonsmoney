@@ -5,6 +5,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const refreshBalance = () => {
         balanceEl.textContent = formatMoney(balance);
         const purchased = catalog.filter(item => item.count > 0);
+        if (receiptDate) {
+            receiptDate.textContent = new Date().toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+        }
         receiptItems.innerHTML = purchased.map(item => `<p>${item.name} x <strong>${item.count}</strong> ${formatMoney(item.price * item.count)}</p>`).join('');
         const spent = catalog.reduce((sum, item) => sum + item.price * item.count, 0);
         receiptTotal.textContent = 'Total: ' + formatMoney(spent);
@@ -16,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const receiptBillion = document.getElementById('receipt-billion');
     const receiptPercent = document.getElementById('receipt-percent');
     const catalog = [];
+    const receiptDate = document.getElementById('receipt-date');
 
     document.querySelectorAll('.item').forEach(item => {
         const price = Number(item.querySelector('.price').textContent.replace(/[^0-9.-]/g, ''));
