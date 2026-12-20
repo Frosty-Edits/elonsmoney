@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
             refreshBalance();
             buy.disabled = balance < price;
             sell.disabled = count < 1;
+            quantity.max = isOnce ? 1 : count + Math.floor(balance / price);
         });
 
         quantity.addEventListener('change', () => {
@@ -62,6 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
             refreshBalance();
             buy.disabled = balance < price || (isOnce && count > 0);
             sell.disabled = count < 1;
+            quantity.max = isOnce ? 1 : count + Math.floor(balance / price);
         });
 
         sell.addEventListener('click', () => {
@@ -72,6 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
             refreshBalance();
             buy.disabled = balance < price;
             sell.disabled = count < 1;
+            quantity.max = isOnce ? 1 : count + Math.floor(balance / price);
         });
     });
 });
