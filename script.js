@@ -16,6 +16,8 @@ document.addEventListener('DOMContentLoaded', () => {
             count += 1;
             quantity.value = count;
             balanceEl.textContent = formatMoney(balance);
+            buy.disabled = balance < price;
+            sell.disabled = count < 1;
         });
 
         sell.addEventListener('click', () => {
@@ -24,6 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
             balance += price;
             quantity.value = count;
             balanceEl.textContent = formatMoney(balance);
+            buy.disabled = balance < price;
+            sell.disabled = count < 1;
         });
     });
 });
