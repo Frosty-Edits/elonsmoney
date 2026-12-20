@@ -2,11 +2,25 @@ document.addEventListener('DOMContentLoaded', () => {
     const balanceEl = document.getElementById('balance-amount');
     let balance = 830000000000;
     const formatMoney = value => '$' + value.toLocaleString('en-US');
-    const refreshBalance = () => { balanceEl.textContent = formatMoney(balance); };
+    const refreshBalance = () => {
+        balanceEl.textContent = formatMoney(balance);
+        const spent = catalog.reduce((sum, item) => sum + item.price * item.count, 0);
+        receiptTotal.textContent = 'Total: ' + formatMoney(spent);
+        receiptBillion.textContent = '(' + (spent / 1000000000).toFixed(1) + ' billion USD)';
+        receiptPercent.textContent = 'You only spent ' + ((spent / 830000000000) * 100).toFixed(6) + '% of the total';
+    };
+    const receiptItems = document.getElementById('receipt-items');
+    const receiptTotal = document.getElementById('receipt-total');
+    const receiptBillion = document.getElementById('receipt-billion');
+    const receiptPercent = document.getElementById('receipt-percent');
+    const catalog = [];
 
     document.querySelectorAll('.item').forEach(item => {
         const price = Number(item.querySelector('.price').textContent.replace(/[^0-9.-]/g, ''));
         const isOnce = item.hasAttribute('data-once');
+        const name = item.querySelector('h3').textContent;
+        const state = { name, price, get count() { return count; } };
+        catalog.push(state);
         const buy = item.querySelector('.buy');
         const sell = item.querySelector('.sell');
         let count = 0;
