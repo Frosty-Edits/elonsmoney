@@ -243,3 +243,18 @@ center {
         gap: 20px;
     }
 }
+
+@media (max-width: 560px) {
+    #items {
+        grid-template-columns: 1fr;
+        padding: 0 16px;
+    }
+
+    .item {
+        max-width: 420px;
+    }
+
+    #receipt {
+        margin: 28px 16px;
+    }
+}

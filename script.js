@@ -4,6 +4,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const formatMoney = value => '$' + value.toLocaleString('en-US');
     const refreshBalance = () => {
         balanceEl.textContent = formatMoney(balance);
+        const purchased = catalog.filter(item => item.count > 0);
+        receiptItems.innerHTML = purchased.map(item => `<p>${item.name} x <strong>${item.count}</strong> ${formatMoney(item.price * item.count)}</p>`).join('');
         const spent = catalog.reduce((sum, item) => sum + item.price * item.count, 0);
         receiptTotal.textContent = 'Total: ' + formatMoney(spent);
         receiptBillion.textContent = '(' + (spent / 1000000000).toFixed(1) + ' billion USD)';
