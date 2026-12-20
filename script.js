@@ -21,6 +21,24 @@ document.addEventListener('DOMContentLoaded', () => {
             sell.disabled = count < 1;
         });
 
+        quantity.addEventListener('change', () => {
+            const requested = Math.max(0, Math.floor(Number(quantity.value) || 0));
+            const difference = requested - count;
+            if (difference > 0) {
+                const affordable = Math.floor(balance / price);
+                const added = Math.min(difference, affordable, isOnce ? 1 : difference);
+                count += added;
+                balance -= added * price;
+            } else if (difference < 0) {
+                count = requested;
+                balance += Math.abs(difference) * price;
+            }
+            quantity.value = count;
+            balanceEl.textContent = formatMoney(balance);
+            buy.disabled = balance < price || (isOnce && count > 0);
+            sell.disabled = count < 1;
+        });
+
         sell.addEventListener('click', () => {
             if (count < 1) return;
             count -= 1;
