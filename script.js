@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const price = Number(item.querySelector('.price').textContent.replace(/[^0-9.-]/g, ''));
         const isOnce = item.hasAttribute('data-once');
         const name = item.querySelector('h3').textContent;
-        const state = { name, price, get count() { return count; } };
+        const state = { name, price, get count() { return count; }, isOnce };
         catalog.push(state);
         const buy = item.querySelector('.buy');
         const sell = item.querySelector('.sell');
@@ -37,7 +37,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const quantity = item.querySelector('.quantity');
 
         buy.addEventListener('click', () => {
-            if (balance < price || (isOnce && count > 0)) return;
+            if (balance < price || (isOnce && count > 0)) {
+                refreshBalance();
+                return;
+            }
             balance -= price;
             count += 1;
             quantity.value = count;

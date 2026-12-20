@@ -258,3 +258,11 @@ center {
         margin: 28px 16px;
     }
 }
+
+.controls {
+    flex-wrap: wrap;
+}
+
+.quantity {
+    min-width: 52px;
+}
